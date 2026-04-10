@@ -1,10 +1,10 @@
-# SoftProjector - Andhra Kraisthava Keerthanalu (Telugu-English Bilingual)
+# SoftProjector - SDA Kraisthava Keerthanalu (Telugu-English Bilingual)
 
-This repository contains the **Andhra Kraisthava Keerthanalu** hymnal in a bilingual format compatible with [SoftProjector](https://softprojector.org/).
+This repository contains the **Seventh-day Adventist Kraisthava Keerthanalu** hymnal in a bilingual format compatible with [SoftProjector](https://softprojector.org/).
 
 ## 🎵 What's Inside
 
-- **`AKK_Telugu_English.sps`** — 282 songs with each slide line showing:
+- **`SoftProjector-SDA-TeluguHymnal-Tel-Eng-version.sps`** — 282 songs with each slide line showing:
   ```
   Telugu Script Line | English Transliteration Line
   ```
@@ -25,12 +25,12 @@ Both books share the same song index numbers, enabling accurate bilingual pairin
 ## 🛠️ Installation Guide
 
 1. Install [SoftProjector](https://softprojector.org/download.html)
-2. Download **`AKK_Telugu_English.sps`** from this repository
+2. Download **`SoftProjector-SDA-TeluguHymnal-Tel-Eng-version.sps`** from this repository
 3. Open SoftProjector
 4. Go to **Edit → Manage Database**
 5. Click the **Songbooks** tab
 6. Click **Import**
-7. Select the downloaded `AKK_Telugu_English.sps` file
+7. Select the downloaded `SoftProjector-SDA-TeluguHymnal-Tel-Eng-version.sps` file
 8. Click **Open**, then **Close**
 9. ✅ Songs are now available from the **Songs** tab
 
